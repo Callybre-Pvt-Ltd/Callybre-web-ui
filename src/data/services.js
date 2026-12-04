@@ -82,7 +82,7 @@ export const itServices = [
     title: 'Web Development',
     color: 'purple',
     icon: 'webdev',
-    description: 'High performance, custom websites and web applications built for scale.',
+    description: 'Custom websites and web applications engineered for speed, reliability, and scale.',
     modalId: null,
   },
   {
@@ -90,7 +90,7 @@ export const itServices = [
     title: 'Mobile App Dev',
     color: 'blue',
     icon: 'mobile',
-    description: 'Native & cross-platform apps engineered for iOS and Android.',
+    description: 'Native and cross-platform mobile apps designed for iOS and Android.',
     modalId: null,
   },
   {
@@ -98,7 +98,7 @@ export const itServices = [
     title: 'AI Automation',
     color: 'indigo',
     icon: 'ai',
-    description: 'Intelligent workflows designed to automate and optimize business processes.',
+    description: 'Intelligent workflows that automate repetitive tasks and streamline business operations.',
     modalId: null,
   },
   {
@@ -106,7 +106,7 @@ export const itServices = [
     title: 'Cyber Security',
     color: 'emerald',
     icon: 'shield',
-    description: 'Enterprise-grade security solutions protecting your digital assets.',
+    description: 'Comprehensive security practices that protect your systems and customer data.',
     modalId: null,
   },
 ]
@@ -117,7 +117,7 @@ export const dmServices = [
     title: 'Video Shoot',
     color: 'rose',
     icon: 'video',
-    description: 'Professional, high-quality video production for visual storytelling.',
+    description: 'Professional video production crafted for compelling visual storytelling.',
     modalId: 'videoModal',
   },
   {
@@ -125,7 +125,7 @@ export const dmServices = [
     title: 'SEO, AEO, GEO',
     color: 'amber',
     icon: 'seo',
-    description: 'Comprehensive optimization across search engines and AI platforms.',
+    description: 'Search optimization across traditional search engines and modern AI platforms.',
     modalId: null,
   },
 ]
@@ -135,30 +135,30 @@ export const methodologySteps = [
     number: '01',
     title: 'Discovery',
     color: 'purple',
-    text: 'We dive deep into your business goals, target audience, and market landscape to build a solid foundation.',
+    text: 'We study your business goals, target audience, and market landscape to establish a clear foundation.',
   },
   {
     number: '02',
     title: 'Strategy',
     color: 'blue',
-    text: 'Crafting a bespoke roadmap that aligns technical requirements with your overarching business objectives.',
+    text: 'We design a tailored roadmap that aligns technical architecture with your core business objectives.',
   },
   {
     number: '03',
     title: 'Execution',
     color: 'purple',
-    text: 'Our agile development process ensures transparent, iterative progress with high-quality, clean code.',
+    text: 'Our agile workflow delivers transparent, iterative progress backed by clean and maintainable code.',
   },
   {
     number: '04',
     title: 'Launch',
     color: 'blue',
-    text: 'Rigorous testing, performance tuning and a smooth deployment so go-live day is uneventful.',
+    text: 'We handle thorough testing, performance tuning, and deployment so your launch runs smoothly.',
   },
   {
     number: '05',
     title: 'Growth & Support',
     color: 'purple',
-    text: 'Post-launch monitoring, SEO and marketing support, and continuous improvements as you scale.',
+    text: 'We provide ongoing monitoring, search and marketing support, and continuous improvements as you grow.',
   },
 ]

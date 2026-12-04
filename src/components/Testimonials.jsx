@@ -38,7 +38,7 @@ const STYLES = `
   .tw-head {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 48px 56px;
+    padding: 0 clamp(24px, 4vw, 48px) clamp(32px, 5vw, 56px);
     box-sizing: border-box;
     display: flex;
     align-items: flex-end;

@@ -60,8 +60,8 @@ export default function Hero() {
 
               {/* Headline */}
               <h1
-                className="hero-fade-in font-black leading-[0.88] tracking-[-0.04em] text-white mb-8"
-                style={{ fontSize: 'clamp(3.2rem,9.5vw,8.5rem)', '--delay': '0.08s' }}
+                className="hero-fade-in font-black leading-[0.9] tracking-[-0.04em] text-white mb-6 sm:mb-8"
+                style={{ fontSize: 'clamp(2.5rem, 9vw, 8.5rem)', '--delay': '0.08s' }}
               >
                 <span className="block">WE BUILD</span>
                 <span className="block text-white/[0.12]">THINGS THAT</span>
@@ -83,16 +83,14 @@ export default function Hero() {
 
               {/* Sub-copy */}
               <p
-                className="hero-fade-in text-zinc-600 leading-[1.7] mb-10 max-w-[420px]"
+                className="hero-fade-in text-zinc-400 leading-[1.7] mb-8 sm:mb-10 max-w-[440px]"
                 style={{ fontSize: 'clamp(14px,1.8vw,17px)', '--delay': '0.20s' }}
               >
-                Custom web platforms, mobile apps, AI automations and
-                marketing — built as one integrated growth engine for
-                startups and small businesses.
+                Custom web platforms, mobile apps, AI automations, and marketing. Built as one integrated growth engine for startups and small businesses.
               </p>
 
               {/* CTAs */}
-              <div className="hero-fade-in flex flex-wrap items-center gap-4 mb-16" style={{ '--delay': '0.32s' }}>
+              <div className="hero-fade-in flex flex-wrap items-center gap-3 sm:gap-4 mb-10 sm:mb-16" style={{ '--delay': '0.32s' }}>
                 <a href="#services" className="btn-primary">
                   Explore Services <span className="hero-arrow-icon">→</span>
                 </a>
@@ -113,15 +111,17 @@ export default function Hero() {
                 ['02', 'Mobile Apps'],
                 ['03', 'AI Automation'],
                 ['04', 'IT Consulting'],
-                ['05', 'SEO &amp; Marketing'],
+                ['05', 'SEO & Marketing'],
                 ['06', 'Video Production'],
               ].map(([num, name]) => (
                 <a
                   key={name}
                   href="#services"
                   className="flex justify-between items-center py-[11px] text-[10px] font-bold tracking-[0.16em] uppercase text-zinc-700 border-b border-white/[0.04] last:border-b-0 hover:text-white transition-colors group"
-                  dangerouslySetInnerHTML={{ __html: `<span>${name}</span><span class="text-[9px] text-zinc-800 group-hover:text-violet-400 transition-colors">${num}</span>` }}
-                />
+                >
+                  <span>{name}</span>
+                  <span className="text-[9px] text-zinc-800 group-hover:text-violet-400 transition-colors">{num}</span>
+                </a>
               ))}
             </div>
 

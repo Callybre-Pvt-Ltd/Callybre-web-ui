@@ -88,9 +88,9 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       <div
-        className="lg:hidden overflow-hidden transition-all duration-300"
+        className="lg:hidden overflow-y-auto transition-all duration-300"
         style={{
-          maxHeight: open ? '400px' : '0',
+          maxHeight: open ? 'calc(100dvh - 72px)' : '0',
           borderTop: open ? '1px solid rgba(255,255,255,0.06)' : 'none',
           background: 'rgba(10,10,10,0.97)',
         }}

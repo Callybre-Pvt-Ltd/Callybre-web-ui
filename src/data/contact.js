@@ -16,14 +16,14 @@ export const CONTACT_COPY = {
   titleTop: 'Contact',
   titleBottom: 'Us',
   intro:
-    'Tell us what you are building. Share a few details and we will get back to you with next steps and a rough estimate.',
+    'Tell us what you are building. Share a few details and we will reply with clear next steps and an initial estimate.',
   submitLabel: 'Send Message',
   successTitle: 'Message received.',
-  successText: 'Thanks for reaching out — we will get back to you shortly.',
+  successText: 'Thank you for reaching out. We will get back to you shortly.',
   // Shown only if the message couldn't reach our server after several retries
   failedTitle: "That didn't go through.",
   failedText:
-    "Our server isn't responding right now. Send it by email instead and it'll reach us straight away. Your details are already filled in.",
+    'Our server is not responding right now. Please send your message by email instead, with your details already filled in.',
 }
 
 // Labels for the bottom info strip of the contact section
@@ -40,7 +40,7 @@ export const SERVICE_OPTIONS = [
   'AI Automation',
   'Video Shoot',
   'SEO, AEO, GEO',
-  'Just Want to Chat ??',
+  'Just Want to Chat',
 ]
 
 // Fired by other sections (e.g. service rows) to pre-select a service in the form

@@ -25,16 +25,16 @@ function ServiceRow({ service }) {
     <a
       href="#contact"
       onClick={() => selectService(service.title)}
-      className="service-item group relative flex border-t border-white/[0.06] first-of-type:border-t-0 items-center gap-4 sm:gap-5 min-h-[88px] sm:min-h-[112px] px-5 sm:px-8 py-4 sm:py-5 text-left transition-colors hover:bg-white/[0.04] focus-visible:outline-none focus-visible:bg-white/[0.05]"
+      className="service-item group relative flex border-t border-white/[0.06] first-of-type:border-t-0 items-center gap-3.5 sm:gap-5 min-h-[76px] sm:min-h-[96px] lg:min-h-[112px] px-4 sm:px-6 lg:px-8 py-3.5 sm:py-4 lg:py-5 text-left transition-colors hover:bg-white/[0.04] focus-visible:outline-none focus-visible:bg-white/[0.05]"
     >
-      <div className={`w-11 h-11 shrink-0 flex items-center justify-center bg-white/[0.04] border border-white/[0.08] ${ACCENT_ICON[service.color] || 'text-white'} transition-transform duration-300 group-hover:scale-110`}>
+      <div className={`w-10 h-10 sm:w-11 sm:h-11 shrink-0 flex items-center justify-center bg-white/[0.04] border border-white/[0.08] ${ACCENT_ICON[service.color] || 'text-white'} transition-transform duration-300 group-hover:scale-110`}>
         <Icon name={service.icon} className="w-5 h-5" />
       </div>
       <div className="flex-1 min-w-0">
-        <div className="text-[15px] sm:text-[16px] font-bold leading-snug text-white group-hover:text-violet-300 transition-colors">
+        <div className="text-[14px] sm:text-[15px] lg:text-[16px] font-bold leading-snug text-white group-hover:text-violet-300 transition-colors">
           {service.title}
         </div>
-        <div className="text-[12.5px] sm:text-[13px] text-zinc-400 mt-1 leading-relaxed">
+        <div className="text-[12px] sm:text-[12.5px] lg:text-[13px] text-zinc-400 mt-1 leading-relaxed">
           {service.description}
         </div>
       </div>
@@ -283,7 +283,7 @@ export default function ServicesSection() {
     <section
       id="services"
       ref={sectionRef}
-      className="trigger relative bg-[#0a0a0a] border-t border-white/[0.06] overflow-hidden h-screen flex items-center z-10"
+      className="trigger relative bg-[#0a0a0a] border-t border-white/[0.06] overflow-hidden h-[100dvh] flex items-center z-10"
       style={{ clipPath: 'inset(0)' }}
     >
       {/* ═════════════════════════════════════════════════════════════
@@ -317,20 +317,20 @@ export default function ServicesSection() {
       ═════════════════════════════════════════════════════════════ */}
       <div
         ref={trackRef}
-        className="relative z-10 flex flex-row w-[200vw] md:w-full md:grid md:grid-cols-2 md:max-w-7xl md:mx-auto px-0 md:px-12 md:gap-16 items-center h-full will-change-transform"
+        className="relative z-10 flex flex-row w-[200vw] md:w-full md:grid md:grid-cols-2 md:max-w-7xl md:mx-auto px-0 md:px-8 lg:px-12 md:gap-8 lg:gap-16 items-center h-full will-change-transform"
       >
         {/* ── PANEL 1 / LEFT COLUMN: Intro Text ── */}
         <div
           ref={leftContentRef}
-          className="w-screen md:w-auto shrink-0 px-6 sm:px-10 md:px-0 flex flex-col justify-center py-8 sm:py-12 h-full max-h-screen"
+          className="w-screen md:w-auto shrink-0 px-6 sm:px-10 md:px-0 flex flex-col justify-center pt-[76px] pb-6 md:py-12 h-full max-h-[100dvh] overflow-y-auto no-scrollbar"
         >
           <div className="max-w-lg mx-auto md:mx-0 w-full">
             <p className="sec-label">What We Do</p>
-            <h2 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight text-white leading-tight mt-1">
+            <h2 className="text-2xl sm:text-3xl lg:text-5xl font-black tracking-tight text-white leading-tight mt-1">
               Our Expertise
             </h2>
-            <p className="mt-2.5 sm:mt-4 text-zinc-400 text-[13px] sm:text-[15px] leading-relaxed">
-              IT consulting and custom engineering — built for scale, performance, and long-term security.
+            <p className="mt-2.5 sm:mt-4 text-zinc-400 text-[13px] sm:text-[14px] lg:text-[15px] leading-relaxed">
+              IT consulting and custom engineering built for scale, performance, and lasting security.
             </p>
 
             <div className="h-px bg-white/[0.08] my-4 sm:my-6" />
@@ -338,17 +338,17 @@ export default function ServicesSection() {
             <p className="sec-label text-[11px] text-violet-400 font-bold uppercase tracking-widest">
               Why Callybre
             </p>
-            <p className="text-[12.5px] sm:text-[14px] text-zinc-400 leading-relaxed mt-1.5 sm:mt-2">
-              Every technical decision — from architecture to deployment — points at the same goal: measurable, reliable growth.
+            <p className="text-[12.5px] sm:text-[13.5px] lg:text-[14px] text-zinc-400 leading-relaxed mt-1.5 sm:mt-2">
+              Every technical decision, from architecture to deployment, serves one goal: measurable and reliable growth.
             </p>
 
             {/* Feature Checkmarks */}
-            <div className="mt-4 sm:mt-6 space-y-2.5 sm:space-y-3.5">
+            <div className="mt-4 sm:mt-6 space-y-2 sm:space-y-3">
               {[
                 'Clean, documented code',
                 'Short delivery sprints',
-                'Security built in from day 1',
-                'Dedicated post-launch support',
+                'Security built in from day one',
+                'Dedicated ongoing support',
               ].map((text) => (
                 <div key={text} className="flex items-center gap-3 text-[12.5px] sm:text-[13px] text-zinc-300">
                   <span className="text-emerald-400 font-bold text-sm sm:text-base">✓</span>
@@ -358,7 +358,7 @@ export default function ServicesSection() {
             </div>
 
             {/* CTA Button & Mobile Indicator */}
-            <div className="pt-5 sm:pt-8 flex items-center justify-between gap-4">
+            <div className="pt-5 sm:pt-7 flex flex-wrap items-center justify-between gap-4">
               <a
                 href="#contact"
                 className="btn-primary inline-flex items-center gap-2 text-[11px] sm:text-[12px] uppercase tracking-wider font-bold cursor-pointer"
@@ -377,7 +377,7 @@ export default function ServicesSection() {
         {/* ── PANEL 2 / RIGHT COLUMN: Services Card (Revealed with Animated Card) ── */}
         <div
           ref={rightContentRef}
-          className="w-screen md:w-auto shrink-0 px-6 sm:px-10 md:px-0 flex flex-col justify-center py-8 sm:py-12 h-full max-h-screen will-change-transform"
+          className="w-screen md:w-auto shrink-0 px-5 sm:px-10 md:px-0 flex flex-col justify-center pt-[76px] pb-6 md:py-12 h-full max-h-[100dvh] overflow-y-auto no-scrollbar will-change-transform"
         >
           <div className="max-w-lg w-full mx-auto md:max-w-none">
             {/* Header Badge — Clean without service count or green dot */}

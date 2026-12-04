@@ -26,7 +26,7 @@ export default function Modal({ id, icon, iconColor = '#a78bfa', title, subtitle
       <div className="modal-content relative w-full max-w-3xl bg-[#111111] border border-white/[0.09] overflow-hidden flex flex-col max-h-[90vh]">
 
         {/* Header */}
-        <div className="flex items-start justify-between p-8 pb-6 border-b border-white/[0.06]">
+        <div className="flex items-start justify-between p-5 sm:p-8 sm:pb-6 border-b border-white/[0.06]">
           <div className="flex items-center gap-5">
             <div
               className="w-12 h-12 flex items-center justify-center shrink-0"
