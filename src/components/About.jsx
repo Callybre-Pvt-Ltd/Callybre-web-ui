@@ -65,8 +65,8 @@ export default function About() {
     <section id="about" className="bg-[#0d0d0d] border-t border-white/[0.06]">
 
       {/* ═══════════ DESKTOP ═══════════ */}
-      <div className="hidden md:block py-28 max-w-7xl mx-auto px-6 lg:px-12">
-        <div className="grid lg:grid-cols-2 gap-16 items-start">
+      <div className="hidden md:block py-20 lg:py-28 max-w-7xl mx-auto px-6 md:px-10 lg:px-12">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
 
           <div ref={headRef} className="reveal-on-scroll">
             <p className="sec-label">About Callybre</p>
@@ -76,13 +76,13 @@ export default function About() {
             </h2>
             <p className="mt-6 text-zinc-400 text-[15px] leading-relaxed">
               Callybre is an IT consulting and digital marketing studio. We build the
-              platforms, apps and automations your business runs on — and the content
-              and search strategy that brings customers to them.
+              platforms, apps, and automations your business runs on, along with the
+              content and search strategy that brings customers to them.
             </p>
             <p className="mt-4 text-zinc-500 text-[14px] leading-relaxed">
-              Most businesses hire one team to build and another to promote, and the two
-              never quite line up. We do both, so every decision from code to campaign
-              points at the same goal: growth you can measure.
+              Most businesses hire one team to build and another to promote, which often
+              leaves the two disconnected. We handle both under one roof so every decision,
+              from code to campaign, drives measurable growth.
             </p>
             <div className="mt-10">
               <a href="#contact" className="btn-primary">Work With Us →</a>
@@ -107,7 +107,7 @@ export default function About() {
 
       {/* ═══════════ MOBILE — GSAP horizontal scroll ═══════════ */}
       <div ref={mSectionRef} className="md:hidden">
-        <div className="sticky top-0 h-screen flex flex-col bg-[#0d0d0d] overflow-hidden">
+        <div className="sticky top-0 h-[100dvh] flex flex-col bg-[#0d0d0d] overflow-hidden">
 
           {/* Progress bar */}
           <div className="h-[1px] bg-white/[0.07] mx-6 mb-6 mt-[72px] shrink-0">
@@ -133,13 +133,13 @@ export default function About() {
               </h2>
               <p className="text-zinc-400 text-[13px] leading-relaxed mb-3 max-w-[320px]">
                 Callybre is an IT consulting and digital marketing studio. We build the
-                platforms, apps and automations your business runs on — and the content
-                and search strategy that brings customers to them.
+                platforms, apps, and automations your business runs on, along with the
+                content and search strategy that brings customers to them.
               </p>
-              <p className="text-zinc-600 text-[12px] leading-relaxed mb-7 max-w-[300px]">
-                Most businesses hire one team to build and another to promote, and the two
-                never quite line up. We do both, so every decision from code to campaign
-                points at the same goal: growth you can measure.
+              <p className="text-zinc-500 text-[12px] leading-relaxed mb-7 max-w-[300px]">
+                Most businesses hire one team to build and another to promote, which often
+                leaves the two disconnected. We handle both under one roof so every decision,
+                from code to campaign, drives measurable growth.
               </p>
               <a href="#contact" className="btn-primary self-start text-[11px]" style={{ padding: '0.6rem 1.25rem' }}>
                 Work With Us →

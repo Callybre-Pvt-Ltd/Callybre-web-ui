@@ -93,7 +93,7 @@ const STYLES = `
   @media(min-width:769px) and (max-width:1366px){
     .cover-card{width:300px;min-height:370px;}
     .cf-stage{min-height:390px;}
-    .cf-body{padding:20px 20px 18px;}
+    .cc-body{padding:22px 22px 18px;}
     .cf-nav{padding:14px 0 10px;}
     .cf-hint{padding-bottom:6px;}
     .cf-active-label{padding:6px 24px 0;}
@@ -145,10 +145,16 @@ export default function Portfolio() {
     const cards = cardRefs.current.filter(Boolean)
     if (!cards.length) return
 
-    const CARD_W  = cards[0].offsetWidth || 340
+    let CARD_W  = cards[0].offsetWidth || 340
     const GAP     = 32
-    const SPREAD  = CARD_W * 0.72 + GAP * 0.6
+    let SPREAD  = CARD_W * 0.72 + GAP * 0.6
     const playhead = proxyRef.current
+
+    const onResize = () => {
+      CARD_W = cards[0].offsetWidth || 340
+      SPREAD = CARD_W * 0.72 + GAP * 0.6
+    }
+    window.addEventListener("resize", onResize)
 
     const applyFrame = () => {
       const prog = playhead.offset
@@ -195,6 +201,7 @@ export default function Portfolio() {
 
     return () => {
       gsap.ticker.remove(applyFrame)
+      window.removeEventListener("resize", onResize)
       drag.kill()
     }
   }, [normalise, N, ORIGIN])

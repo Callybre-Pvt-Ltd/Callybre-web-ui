@@ -2,10 +2,10 @@ import Modal from '../Modal.jsx'
 
 const INCLUSIONS = [
   'High-retention short-form reel formats',
-  'Perfect for vehicle deliveries & inaugurations',
+  'Ideal for product launches, deliveries, and inaugurations',
   'Professional on-location shoot',
-  'Color grading & sound design',
-  'Delivery in 48–72 hours',
+  'Color grading and sound design',
+  'Delivery within 48 to 72 hours',
 ]
 
 export default function VideoModal() {

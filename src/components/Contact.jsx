@@ -222,7 +222,7 @@ function ContactTitle() {
 
       <h2
         className="relative font-black tracking-[-0.03em] text-white leading-[0.92] contact-chroma"
-        style={{ fontSize: 'clamp(3.2rem, 7vw, 6rem)' }}
+        style={{ fontSize: 'clamp(2.75rem, 6.5vw, 6rem)' }}
       >
         <span className="block">{CONTACT_COPY.titleTop}</span>
         <span className="flex items-center gap-5">
@@ -259,12 +259,12 @@ export default function Contact() {
             {/* Main area: form + title */}
             <div className="grid grid-cols-1 md:grid-cols-2">
               {/* Title — first on mobile, right on desktop */}
-              <div className="order-1 md:order-2 px-6 sm:px-10 lg:px-16 pt-14 pb-10 md:py-20 flex items-center md:border-l border-white/[0.08] overflow-hidden">
+              <div className="order-1 md:order-2 px-6 sm:px-8 lg:px-16 pt-12 pb-8 md:py-20 flex items-center md:border-l border-white/[0.08] overflow-hidden">
                 <ContactTitle />
               </div>
 
               {/* Form */}
-              <div className="order-2 md:order-1 px-6 sm:px-10 lg:px-16 pb-14 pt-4 md:py-20 border-t md:border-t-0 border-white/[0.08]">
+              <div className="order-2 md:order-1 px-6 sm:px-8 lg:px-16 pb-12 pt-4 md:py-20 border-t md:border-t-0 border-white/[0.08]">
                 <div className="max-w-md">
                   <ContactForm />
                 </div>

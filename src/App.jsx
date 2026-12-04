@@ -7,7 +7,6 @@ import Methodology from './components/Methodology.jsx'
 import Portfolio from './components/Portfolio.jsx'
 import About from './components/About.jsx'
 import Testimonials from './components/Testimonials.jsx'
-import FAQ from './components/FAQ.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
 import VideoModal from './components/modals/VideoModal.jsx'
@@ -40,7 +39,6 @@ export default function App() {
           <Portfolio />
           <About />
           <Testimonials />
-          <FAQ />
           <Contact />
         </main>
         <Footer />

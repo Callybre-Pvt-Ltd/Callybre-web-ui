@@ -61,10 +61,10 @@ export default function Methodology() {
       {/* ═══════════════════════════════════════
           DESKTOP — unchanged table rows
       ═══════════════════════════════════════ */}
-      <div className="hidden md:block py-28 max-w-7xl mx-auto px-6 lg:px-20">
+      <div className="hidden md:block py-20 lg:py-28 max-w-7xl mx-auto px-6 md:px-10 lg:px-20">
 
         {/* Heading */}
-        <div ref={headRef} className="reveal-on-scroll mb-16">
+        <div ref={headRef} className="reveal-on-scroll mb-12 lg:mb-16">
           <p className="sec-label">How We Work</p>
           <h2 className="text-4xl md:text-5xl font-black tracking-tight text-white leading-tight mt-1">
             Our Process
@@ -78,7 +78,7 @@ export default function Methodology() {
           return (
             <Reveal key={step.number} delay={i * 0.07}>
               <div
-                className={`group grid grid-cols-[80px_1fr_1.4fr] gap-10 py-10 ${
+                className={`group grid grid-cols-[60px_1fr_1.4fr] lg:grid-cols-[80px_1fr_1.4fr] gap-6 lg:gap-10 py-8 lg:py-10 ${
                   !isLast ? 'border-b border-white/[0.06]' : ''
                 } hover:bg-white/[0.02] transition-colors duration-200 px-2`}
               >
@@ -113,7 +113,7 @@ export default function Methodology() {
         className="md:hidden"
       >
         {/* Sticky viewport panel */}
-        <div className="sticky top-0 h-screen flex flex-col bg-[#0d0d0d] overflow-hidden">
+        <div className="sticky top-0 h-[100dvh] flex flex-col bg-[#0d0d0d] overflow-hidden">
 
           {/* Heading */}
           <div className="px-6 pt-[68px] pb-3 shrink-0">

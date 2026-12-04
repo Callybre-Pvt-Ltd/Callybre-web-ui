@@ -42,7 +42,7 @@ export default function WhyUs() {
       const track   = dTrackRef.current
       if (!section || !track) return
 
-      const getAmt = () => -(track.scrollWidth - track.clientWidth)
+      const getAmt = () => Math.min(0, -(track.scrollWidth - track.clientWidth))
 
       gsap.from(track.querySelectorAll('.why-card'), {
         opacity: 0, y: 40, stagger: 0.1, duration: 0.6, ease: 'power3.out',
@@ -117,13 +117,13 @@ export default function WhyUs() {
       {/* ═══════════════════════════════════════
           DESKTOP — pinned horizontal scroll
       ═══════════════════════════════════════ */}
-      <div ref={dSectionRef} className="hidden md:flex flex-col max-w-none px-6 md:px-12 lg:px-20 py-16 bg-[#0a0a0a] relative z-20">
+      <div ref={dSectionRef} className="hidden md:flex flex-col max-w-none px-6 md:px-10 lg:px-20 pt-24 pb-16 bg-[#0a0a0a] relative z-20 overflow-hidden">
 
         {/* Heading */}
-        <div ref={headRef} className="reveal-on-scroll flex items-end justify-between mb-10 max-w-[1360px] mx-auto w-full">
+        <div ref={headRef} className="reveal-on-scroll flex flex-wrap items-end justify-between gap-4 mb-10 max-w-[1360px] mx-auto w-full">
           <div>
             <p className="sec-label">Why Choose Us</p>
-            <h2 className="text-4xl md:text-5xl font-black tracking-tight text-white leading-tight mt-1">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black tracking-tight text-white leading-tight mt-1">
               Built different,{' '}
               <span className="text-zinc-500">delivered better.</span>
             </h2>
@@ -148,7 +148,7 @@ export default function WhyUs() {
             return (
               <div
                 key={item.title}
-                className="why-card flex-none flex flex-col bg-[#111111] border border-white/[0.07] p-8 hover:border-white/[0.18] transition-colors duration-300"
+                className="why-card flex-none flex flex-col bg-[#111111] border border-white/[0.07] p-6 lg:p-8 hover:border-white/[0.18] transition-colors duration-300"
                 style={{ width: 'clamp(280px, 28vw, 360px)' }}
               >
                 <div className="flex items-center justify-between mb-8">
@@ -176,12 +176,12 @@ export default function WhyUs() {
       <div ref={mSectionRef} className="md:hidden">
 
         {/* Sticky viewport panel */}
-        <div className="sticky top-0 h-screen flex flex-col bg-[#0a0a0a] overflow-hidden">
+        <div className="sticky top-0 h-[100dvh] flex flex-col bg-[#0a0a0a] overflow-hidden">
 
           {/* Heading */}
-          <div className="px-6 pt-[68px] pb-3 shrink-0">
+          <div className="px-6 pt-[76px] pb-3 shrink-0">
             <p className="sec-label">Why Choose Us</p>
-            <h2 className="text-[2.2rem] font-black tracking-tight text-white leading-tight mt-1">
+            <h2 className="text-[1.85rem] sm:text-[2.2rem] font-black tracking-tight text-white leading-tight mt-1">
               Built different,{' '}
               <span className="text-zinc-500">better.</span>
             </h2>
@@ -230,7 +230,7 @@ export default function WhyUs() {
                   </div>
 
                   {/* Title */}
-                  <h3 className="text-[1.9rem] font-black text-white tracking-tight leading-tight mb-4">
+                  <h3 className="text-[1.6rem] sm:text-[1.9rem] font-black text-white tracking-tight leading-tight mb-3 sm:mb-4">
                     {item.title}
                   </h3>
 
